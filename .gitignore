@@ -1,0 +1,65 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+.project
+.classpath
+
+# PHP
+vendor/
+composer.lock
+
+# Node
+node_modules/
+package-lock.json
+yarn.lock
+
+# Database
+*.sql
+*.sql.gz
+*.sql.zip
+*.dump
+database.sql
+
+# Logs
+*.log
+error_log
+access_log
+
+# Cache
+cache/
+tmp/
+temp/
+*.cache
+
+# Uploads (keep structure but ignore user uploads)
+assets/images/product/*
+!assets/images/product/.gitkeep
+
+# Admin uploads
+admin/uploads/*
+!admin/uploads/.gitkeep
+
+# Build
+dist/
+build/
+
+# System
+.DS_Store
+*.bak
+*.orig
